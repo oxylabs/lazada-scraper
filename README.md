@@ -10,7 +10,7 @@
   <a href="https://www.youtube.com/@oxylabs"><img src="https://img.shields.io/badge/%E2%96%B6%EF%B8%8F_YouTube-FF0000?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-Oxylabs’ [Lazada Scraper](https://oxylabs.io/products/scraper-api/ecommerce/lazada?utm_source=github&utm_medium=referral&utm_content=lazada-scraper&groupid=877) (a part of Web Scraper API) is a data gathering solution allowing you to extract real-time information from Lazada effortlessly. This brief guide explains how the Lazada Scraper works and provides code examples to understand better how you can use it hassle-free.
+Oxylabs’ [Lazada Scraper](https://oxylabs.io/products/web-api/scrape/ecommerce/lazada?utm_source=github&utm_medium=referral&utm_content=lazada-scraper&groupid=877) is a dedicated endpoint for collecting public Lazada data, so you do not have to build and maintain the fetching layer yourself. New projects reach it through [Web API](https://oxylabs.io/products/web-api?utm_source=github&utm_medium=referral&utm_content=lazada-scraper&groupid=877); this brief guide explains how the Lazada Scraper works and provides code examples you can run.
 
 - [What is the Lazada Scraper?](#what-is-the-lazada-scraper)
 - [How it works](#how-it-works)
